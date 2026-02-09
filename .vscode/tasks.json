@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Backend (FastAPI)",
+      "type": "shell",
+      "command": "cd backend && python -m uvicorn app.main:app --reload --port 8000",
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always"
+      },
+      "isBackground": true
+    },
+    {
+      "label": "Start Frontend (React)",
+      "type": "shell",
+      "command": "cd frontend && npm start",
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always"
+      },
+      "isBackground": true
+    },
+    {
+      "label": "Start Docker Services (Docker Compose)",
+      "type": "shell",
+      "command": "cd docker && docker-compose up --build",
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always"
+      },
+      "isBackground": true
+    }
+  ]
+}
